@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import LandingIntro from "@/components/LandingIntro";
 import { LOGIN_COPY } from "@/lib/constants";
 
 export default function LoginPage() {
@@ -36,9 +37,9 @@ export default function LoginPage() {
 
   return (
     <main className="mx-auto flex w-full max-w-md flex-col justify-center px-4 py-16">
-      <div className="stub p-6 pl-24">
-        <span className="stamp absolute left-4 top-6 inline-flex h-14 w-14 items-center justify-center font-display text-2xl font-bold">?</span>
-        <h1 className="font-display text-3xl font-semibold leading-tight text-ink">{LOGIN_COPY.title}</h1>
+      <LandingIntro />
+      <div className="rounded-2xl border-2 border-line bg-card p-6">
+        <h2 className="font-display text-2xl font-semibold leading-tight text-ink">{LOGIN_COPY.title}</h2>
         <p className="mt-2 text-sm text-muted">{LOGIN_COPY.subtitle}</p>
         <form onSubmit={submit} className="mt-6 flex flex-col gap-3">
           <label htmlFor="password" className="text-sm font-medium text-ink">
