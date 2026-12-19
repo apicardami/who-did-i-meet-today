@@ -159,8 +159,7 @@ export const LOGIN_COPY = {
 export const GALLERY_SLUG = "who-did-i-meet-today";
 export const GALLERY_TRACK_URL = "https://forge-gallery.vercel.app/api/track";
 
-export const PAUSED_BANNER_MESSAGE =
-  "Who Did I Meet Today? is temporarily paused to save on hosting costs. Some features may show errors right now.";
+export const PAUSED_BANNER_MESSAGE = "This project is inactive. It is shown here as part of the Beto Forge portfolio.";
 export const PAUSED_BANNER_CTA = "Want it back? Leave your email and we'll let you know.";
 export const PAUSED_BANNER_PLACEHOLDER = "you@example.com";
 export const PAUSED_BANNER_SUBMIT = "Notify me";
@@ -170,3 +169,24 @@ export const PAUSED_BANNER_DISMISS_LABEL = "Dismiss";
 
 export const LEGAL_LAST_UPDATED = "November 10, 2026";
 export const LEGAL_CONTACT = "https://github.com/apicardami";
+
+export const LANDING = {
+  "name": "Who Did I Meet Today?",
+  "hero": "Remember who you met, when and where.",
+  "description": "A phone-first register of the people you meet, so names and places are easy to find again.",
+  "cardsTitle": "How it works",
+  "cards": [
+    {
+      "title": "Add a person",
+      "text": "Paste a profile link or type a name."
+    },
+    {
+      "title": "Log the meeting",
+      "text": "When and where it happened."
+    },
+    {
+      "title": "Look back",
+      "text": "Find them again later."
+    }
+  ]
+} as const;
