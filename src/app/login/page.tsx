@@ -36,9 +36,9 @@ export default function LoginPage() {
   };
 
   return (
-    <main className="mx-auto flex w-full max-w-md flex-col justify-center px-4 py-16">
+    <main className="mx-auto flex w-full max-w-3xl flex-col justify-center px-4 py-16">
       <LandingIntro />
-      <div className="rounded-2xl border-2 border-line bg-card p-6">
+      <div className="mx-auto w-full max-w-md rounded-2xl border-2 border-line bg-card p-6">
         <h2 className="font-display text-2xl font-semibold leading-tight text-ink">{LOGIN_COPY.title}</h2>
         <p className="mt-2 text-sm text-muted">{LOGIN_COPY.subtitle}</p>
         <form onSubmit={submit} className="mt-6 flex flex-col gap-3">
