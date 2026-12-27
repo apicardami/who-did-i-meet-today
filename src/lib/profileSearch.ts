@@ -57,7 +57,8 @@ export async function searchProfiles(name: string, hint: string | null): Promise
     });
     blocks.push(...res.content);
     if (res.stop_reason === "refusal") {
-      logger.warn("profile search refused", { category: res.stop_details?.category ?? null });
+      const details = res.stop_details;
+      logger.warn("profile search refused", { category: details?.type === "refusal" ? details.category : null });
       break;
     }
     if (res.stop_reason !== "pause_turn") break;
